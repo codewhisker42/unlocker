@@ -1,0 +1,12 @@
+{
+  "ansible": {
+    "ip": "192.168.10.14",
+    "dropbear_port": "7001",
+    #"passphrase_file": "/root/.pass_client-1"
+  },
+  "client-2": {
+		"ip": "172.16.35.152",
+		"dropbear_port": "7002",
+		"passphrase_file": "/root/.pass_client-1"
+	}
+}

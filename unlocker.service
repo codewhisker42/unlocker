@@ -1,0 +1,14 @@
+[Unit]
+Description=Flask Dropbear Unlocker
+After=network.target
+
+[Service]
+User=root
+Group=root
+WorkingDirectory=/root/dropbear
+ExecStart=/root/dropbear/bin/gunicorn --workers 4 --bind 0.0.0.0:5000 main:app
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
